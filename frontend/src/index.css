@@ -1,0 +1,22 @@
+:root {
+  --orange: #ff7a3d;
+  --orange-dark: #e8631f;
+  --teal: #0e7c86;
+  --teal-dark: #0b3c44;
+  --bg: #f4f9f9;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--teal-dark);
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+.page {
+  padding: 20px;
+}

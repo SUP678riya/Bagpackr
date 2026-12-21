@@ -1,0 +1,60 @@
+.section h2 {
+  margin: 0 0 4px;
+  color: var(--teal);
+  font-size: 1.5rem;
+}
+
+.section-sub {
+  margin: 0 0 14px;
+  color: #5b7f84;
+}
+
+.scroller {
+  position: relative;
+}
+
+.package-row {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding: 6px 4px 16px;
+  scrollbar-width: none;
+}
+
+.package-row::-webkit-scrollbar {
+  display: none;
+}
+
+.package-row > .package-card {
+  flex: 0 0 160px;
+}
+
+.arrow {
+  position: absolute;
+  top: 40%;
+  transform: translateY(-50%);
+  z-index: 2;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: var(--white);
+  color: var(--teal);
+  font-size: 1.6rem;
+  line-height: 1;
+  box-shadow: 0 2px 10px rgba(14, 124, 134, 0.3);
+  cursor: pointer;
+}
+
+.arrow:hover {
+  background: var(--orange);
+  color: var(--white);
+}
+
+.arrow-left {
+  left: -12px;
+}
+
+.arrow-right {
+  right: -12px;
+}
