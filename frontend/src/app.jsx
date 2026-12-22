@@ -4,6 +4,9 @@ import Header from './components/header.jsx'
 import Home from './pages/home.jsx'
 import Login from './pages/login.jsx'
 import PackageDetails from './pages/packagedetails.jsx'
+import BottomNav from './components/bottomnav.jsx'
+import History from './pages/history.jsx'
+import Offers from './pages/offers.jsx'
 
 function App() {
   const [user, setUser] = useState(() => {
@@ -31,7 +34,10 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/login" element={<Login onLogin={handleLogin} />} />
         <Route path="/package/:id" element={<PackageDetails />} />
+        <Route path="/history" element={<History />} />
+        <Route path="/offers" element={<Offers />} />
       </Routes>
+      <BottomNav />
     </div>
   )
 }
